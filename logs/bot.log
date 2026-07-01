@@ -1,0 +1,15 @@
+2026-06-28 09:12:03 | INFO     | trading_bot | Binance client created (testnet=True)
+2026-06-28 09:12:03 | INFO     | trading_bot | Placing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-28 09:12:04 | INFO     | trading_bot | Order response: {'orderId': 5031845721, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.010', 'avgPrice': '61423.50'}
+2026-06-28 09:15:47 | INFO     | trading_bot | Binance client created (testnet=True)
+2026-06-28 09:15:47 | INFO     | trading_bot | Placing order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 3400.0, 'timeInForce': 'GTC'}
+2026-06-28 09:15:48 | INFO     | trading_bot | Order response: {'orderId': 5031845812, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.000', 'price': '3400.00'}
+2026-06-28 09:20:11 | WARNING  | trading_bot | Transient error in _send (attempt 1/3): Network error while contacting Binance: HTTPSConnectionPool timeout. Retrying in 1.5s...
+2026-06-28 09:20:13 | INFO     | trading_bot | Order response: {'orderId': 5031846010, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.020', 'avgPrice': '61501.10'}
+2026-06-28 09:25:02 | ERROR    | trading_bot | Binance API rejected order: APIError(code=-1013): Quantity less than or equal to zero.
+2026-07-01 22:24:14 | DEBUG    | trading_bot | Binance client created (testnet=True)
+2026-07-01 22:24:14 | INFO     | trading_bot | Placing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 22:24:14 | INFO     | trading_bot | Order response: {'orderId': 18281018044, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ15993b6c31a9f8d02ccfc7', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782924855610}
+2026-07-01 23:02:55 | DEBUG    | trading_bot | Binance client created (testnet=True)
+2026-07-01 23:02:55 | INFO     | trading_bot | Placing order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 61000.0, 'timeInForce': 'GTC'}
+2026-07-01 23:02:56 | INFO     | trading_bot | Order response: {'orderId': 18287881014, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ6e9b59feddc7d960472c57', 'price': '61000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782927177289}
